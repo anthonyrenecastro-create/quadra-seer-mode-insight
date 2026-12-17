@@ -203,7 +203,7 @@ export const textToSpeechStream = async (
         const prompt = `Read this with a professional, scientific, and calm tone: "${speechText}"`;
 
         const response = await ai.models.generateContent({
-            model: "gemini-2.5-flash-preview-tts",
+            model: "gemini-3.8-flash-tts",
             contents: [{ parts: [{ text: prompt }] }],
             config: {
                 responseModalities: [Modality.AUDIO],
